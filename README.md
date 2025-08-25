@@ -3,7 +3,7 @@
 </div> 
 <div align="center"> 
   <a href=""> 
-    <img src="https://files.catbox.moe/etiz90.jpg" alt="SHAHID KING-MD" height="300"> 
+    <img src="https://files.catbox.moe/etiz90" alt="SHAHID KING-MD" height="300"> 
   </a> 
 </div>
 
