@@ -3,11 +3,11 @@
 </div> 
 <div align="center"> 
   <a href=""> 
-    <img src="https://files.catbox.moe/etiz90" alt="SHAHID KING-MD" height="300"> 
+    <img src="https://files.catbox.moe/etiz90.jpg" alt="SHAHID KING-MD" height="300"> 
   </a> 
 </div>
 
-this is a PATHAN-MD BOT and it's easy to deploy just follow step by step 
+this is a Shahid king-MD BOT and it's easy to deploy just follow step by step 
 
 First 👇👇👇👇clcik All link
 
